@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>momen ✦</title>
+<meta name="theme-color" content="#0b0b0f">
+<meta property="og:title" content="momen ✦">
+<meta property="og:description" content="vibes only.">
+<meta property="og:image" content="assets/foto/foto01.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<div id="progress"></div>
+<div class="bgfx"><i></i><i></i></div>
+<canvas id="fx"></canvas>
+<div class="grain"></div>
+
+<!-- INTRO -->
+<div id="intro">
+  <div class="intro-box">
+    <div class="rings"><i></i><i></i><i></i></div>
+    <button id="startBtn">PUTAR</button>
+    <p class="hint">pakai suara ya ✦</p>
+  </div>
+</div>
+
+<audio id="bgm" src="lagu/komang.mp3" loop preload="auto"></audio>
+<button id="musicBtn" class="hidden" aria-label="Musik">
+  <span class="bars"><i></i><i></i><i></i><i></i></span>
+  <span class="trk">Komang · Raim Laode</span>
+</button>
+
+<!-- HERO KOLASE -->
+<header id="hero">
+  <div id="bigword" aria-hidden="true">GAS</div>
+  <div id="stage"></div>
+  <a href="#mq" class="scroll">scroll ↓</a>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee" id="mq"><div class="track" id="marquee"></div></div>
+
+<!-- KUTIPAN -->
+<section id="quotes">
+  <h3 class="sticker pop">random thoughts</h3>
+  <div id="qwrap"></div>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+  <h3 class="sticker pop alt">gerak dikit</h3>
+  <div class="vwrap pop">
+    <span class="stk">PLAY ✦</span>
+    <video id="vid" controls playsinline preload="metadata" poster="assets/video/poster.jpg">
+      <source src="assets/video/momen.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section id="gallery">
+  <h3 class="sticker pop">dump foto</h3>
+  <div id="grid"></div>
+</section>
+
+<footer>
+  <p class="sticker big pop">udah segitu dulu. lanjut gas terus ✦</p>
+</footer>
+
+<!-- LIRIK BERGERAK -->
+<div id="lyric" class="off"><div id="lyricText"></div></div>
+
+<!-- LIGHTBOX -->
+<div id="lb" class="hidden">
+  <button id="lbClose" aria-label="Tutup">✕</button>
+  <button id="lbPrev" aria-label="Sebelumnya">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button id="lbNext" aria-label="Berikutnya">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
